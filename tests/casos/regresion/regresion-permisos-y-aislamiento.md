@@ -52,7 +52,7 @@ Verificar de forma manual que ChuspaSocial no filtra publicaciones entre cursos,
 2. Con `estudiante_a`, publicar en Curso A: `Publicacion A1 aislamiento`.
 3. Con `estudiante_b`, publicar en Curso B: `Publicacion B1 aislamiento`.
 4. Con `estudiante_a`, publicar en Curso A: `Publicacion A2 moderable` (será la publicación a moderar).
-5. Verificar con `admin` los valores reales de estado de reporte en `report_service.php` y reemplazar `pending`, `actioned` y `dismissed` en los casos.
+5. Tener presentes los estados de reporte definidos en `report.php`: `STATUS_PENDING` = 0, `STATUS_REVIEWED` = 1, `STATUS_DISMISSED` = 2 y `STATUS_ACTIONED` = 3.
 
 ## 3. Casos de prueba
 
@@ -133,7 +133,7 @@ Verificar de forma manual que ChuspaSocial no filtra publicaciones entre cursos,
   1. Iniciar sesión como `estudiante_b`.
   2. Reportar `Publicacion B1 aislamiento` con el motivo indicado.
   3. Iniciar sesión como `admin` y abrir `/local/chuspasocial/moderation.php`.
-- **Resultado esperado:** el reporte aparece en el panel con estado `pending`, el motivo exacto y el autor del reporte.
+- **Resultado esperado:** el reporte aparece en el panel con estado `STATUS_PENDING` (valor 0), el motivo exacto y el autor del reporte.
 
 ### SOC-REG-08
 
@@ -196,7 +196,7 @@ Verificar de forma manual que ChuspaSocial no filtra publicaciones entre cursos,
 
 - **Tipo:** Válido
 - **Escenario:** Cambio de estado de un reporte por el moderador.
-- **Datos de entrada:** usuario `admin`, reporte creado en SOC-REG-07, estados `pending` a `actioned` y otro reporte a `dismissed`.
+- **Datos de entrada:** usuario `admin`, reporte creado en SOC-REG-07, estados `STATUS_PENDING` (0) a `STATUS_ACTIONED` (3) y otro reporte a `STATUS_DISMISSED` (2).
 - **Pasos:**
   1. Iniciar sesión como `admin` y abrir `/local/chuspasocial/moderation.php`.
   2. Marcar el reporte de SOC-REG-07 como resuelto.

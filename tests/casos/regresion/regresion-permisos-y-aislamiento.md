@@ -217,19 +217,19 @@ Verificar de forma manual que ChuspaSocial no filtra publicaciones entre cursos,
 
 ## 4. Plantilla de registro de resultados
 
-| ID | Resultado real | Estado (Pasa/Falla/Bloqueado) | Evidencia | Bug (#) |
-| --- | --- | --- | --- | --- |
-| SOC-REG-01 |  |  |  |  |
-| SOC-REG-02 |  |  |  |  |
-| SOC-REG-03 |  |  |  |  |
-| SOC-REG-04 |  |  |  |  |
-| SOC-REG-05 |  |  |  |  |
-| SOC-REG-06 |  |  |  |  |
-| SOC-REG-07 |  |  |  |  |
-| SOC-REG-08 |  |  |  |  |
-| SOC-REG-09 |  |  |  |  |
-| SOC-REG-10 |  |  |  |  |
-| SOC-REG-11 |  |  |  |  |
-| SOC-REG-12 |  |  |  |  |
-| SOC-REG-13 |  |  |  |  |
-| SOC-REG-14 |  |  |  |  |
+| ID         | Resultado real | Estado (Pasa/Falla/Bloqueado) | Evidencia | Bug (#) |
+| ---------- | -------------- | ----------------------------- | --------- | ------- |
+| SOC-REG-01 |                |                               |           |         |
+| SOC-REG-02 |                |                               |           |         |
+| SOC-REG-03 |                |                               |           |         |
+| SOC-REG-04 |                |                               |           |         |
+| SOC-REG-05 |                |                               |           |         |
+| SOC-REG-06 |                |                               |           |         |
+| SOC-REG-07 |                |                               |           |         |
+| SOC-REG-08 |                |                               |           |         |
+| SOC-REG-09 |                |                               |           |         |
+| SOC-REG-10 |                |                               |           |         |
+| SOC-REG-11 |                |                               |           |         |
+| SOC-REG-12 |                |                               |           |         |
+| SOC-REG-13 |                |                               |           |         |
+| SOC-REG-14 |                |                               |           |         |
